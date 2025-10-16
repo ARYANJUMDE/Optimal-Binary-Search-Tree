@@ -16,3 +16,8 @@ The goal is to determine the **minimum expected search cost** and **optimal BST 
 ---
 
 ## 🧮 Example Input
+
+Number of Book IDs (n): 4
+Keys: 10 20 30 40
+P[i]: 0.1 0.2 0.4 0.3
+Q[i]: 0.05 0.1 0.05 0.05 0.1
